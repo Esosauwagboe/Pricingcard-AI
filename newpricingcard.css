@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+  padding: 50px 0;
+}
+
+/* Container for all pricing cards */
+.pricing-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* Reusable Pricing Card Component */
+.pricing-card {
+  background: #fff;
+  box-shadow: 0 0 10px #ccc;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.pricing-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.pricing-price {
+  font-size: 18px;
+  color: green;
+  margin-bottom: 15px;
+}
+
+.pricing-features {
+  list-style: none;
+  padding-left: 0;
+  margin: 0 0 15px 0;
+}
+
+.pricing-features li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.btn {
+  background: blue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: darkblue;
+}
